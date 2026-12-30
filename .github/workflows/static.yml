@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   deploy:
-    runs-on: self-hosted # Match the labels shown for your runner
+    runs-on: [self-hosted, linux, x64] # Match the labels shown for your runner
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
