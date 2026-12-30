@@ -1,0 +1,5 @@
+name: Self Hosted Runner Test
+
+on: workflow_dispatch:
+
+jobs: test: runs-on: [self-hosted, linux, x64] steps: - name: Check runner run: | echo "Runner is working!" hostname whoami uname -a
